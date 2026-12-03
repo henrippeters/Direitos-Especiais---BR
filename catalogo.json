@@ -1,0 +1,668 @@
+{
+  "jurisdicao": "BR",
+  "data": "2026-12-03",
+  "taxonomia_academica": [
+    {
+      "repositorio": "Direitos-Especiais---BR",
+      "subarea": "Direitos Especiais",
+      "codigo": "6.01.04.00-7",
+      "especialidades": []
+    }
+  ],
+  "grande_area": "6.00.00.00-7 — Ciências Sociais Aplicadas",
+  "area": "6.01.00.00-1 — Direito",
+  "nota_metodologica": "Os destinos por assunto são escolhas editoriais. A tabela lista 19 especialidades; em Direitos Especiais não há especialidades de quarto nível listadas. Para submissões acadêmicas, verificar as regras do formulário específico.",
+  "fonte_da_tabela": "https://institucional.ufrrj.br/corin/files/2023/05/Tabela-Completa-das-Areas-CAPES.pdf#page=19",
+  "assuntos": [
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Relação Jurídica de Consumo (Consumidor, Fornecedor, Produto, Serviço)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Direitos Básicos do Consumidor",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Responsabilidade pelo Fato do Produto e do Serviço (Acidente de Consumo)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Responsabilidade pelo Vício do Produto e do Serviço",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Práticas Comerciais (Oferta, Publicidade, Práticas Abusivas, Cobrança de Dívidas, Bancos de Dados)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Proteção Contratual (Cláusulas Abusivas, Contratos de Adesão)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Superendividamento",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Sanções Administrativas e Infrações Penais de Consumo",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Defesa do Consumidor em Juízo (Ações Individuais e Coletivas)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito do Consumidor",
+      "grupo": null,
+      "assunto": "Comércio Eletrônico e Consumo Digital",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Teoria Geral da Seguridade Social",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Assistência Social (LOAS/BPC)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Saúde Pública (SUS)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Custeio da Previdência Social",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Regime Geral de Previdência Social (RGPS/INSS)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Regimes Próprios de Previdência Social (RPPS - Servidores Públicos)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Regime de Previdência Complementar (Aberta e Fechada)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Benefícios Previdenciários (Aposentadorias, Pensões, Auxílios, Salário-Maternidade)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Serviços Previdenciários (Reabilitação Profissional, Serviço Social)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Acidente do Trabalho e Doenças Ocupacionais Previdenciárias",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Planejamento Previdenciário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Direito Previdenciário Internacional",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Processo Administrativo Previdenciário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Previdenciário (Seguridade Social)",
+      "grupo": null,
+      "assunto": "Processo Judicial Previdenciário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Princípios e Política Nacional do Meio Ambiente",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Licenciamento Ambiental e Estudos de Impacto (EIA/RIMA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Unidades de conservação, áreas de preservação permanente (APP) e reserva legal",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Recursos Hídricos (Direito das Águas)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito Florestal",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Biodiversidade e Biossegurança",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Mudanças Climáticas e Mercado de Carbono",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito Minerário Ambiental",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito Energético e Transição Energética",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Direito dos Resíduos Sólidos",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Ambiental",
+      "assunto": "Responsabilidade Civil, Administrativa e Penal Ambiental",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Política Urbana e Estatuto da Cidade",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Plano Diretor e Zoneamento",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Parcelamento do Solo Urbano (Loteamento e Desmembramento)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Regularização Fundiária Urbana (REURB)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Mobilidade Urbana e Saneamento Básico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Ambiental e Urbanístico",
+      "grupo": "Direito Urbanístico",
+      "assunto": "Patrimônio Histórico, Cultural e Paisagístico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Propriedade Rural e Função Social da Terra",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Reforma Agrária e Desapropriação Rural",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Posse Agrária e Usucapião Especial Rural",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Contratos Agrários (Arrendamento e Parceria Rural)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Crédito Rural e Seguro Agrícola",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Direito Cooperativo Agrário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Regularização Fundiária Rural e Cadastro Ambiental Rural (CAR)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Cadeias Produtivas do Agronegócio e Títulos do Agro (CPR, CRA, LCA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito Agrário e do Agronegócio",
+      "grupo": null,
+      "assunto": "Direito Sanitário e Fitossanitário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito Médico e Odontológico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Responsabilidade Civil e Ética dos Profissionais de Saúde",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito Hospitalar e Gestão de Clínicas",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito Sanitário e Regulação (ANVISA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Direito da Saúde Suplementar (Planos de Saúde)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": null,
+      "assunto": "Judicialização da Saúde Pública e Privada",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Reprodução Humana Assistida",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Engenharia Genética e Células-Tronco",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Transplantes de Órgãos e Tecidos",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Terminalidade da Vida (Eutanásia, Ortotanásia, Testamento Vital)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Direito da Saúde e Biodireito",
+      "grupo": "Biodireito e Bioética",
+      "assunto": "Pesquisa Clínica com Seres Humanos",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Justiça Desportiva e Códigos Disciplinares",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Contratos de Trabalho Desportivo e Direito de Arena/Imagem",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Transferências Nacionais e Internacionais de Atletas (FIFA/CAS)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Dopagem Esportiva",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Sociedades Anônimas do Futebol (SAF)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Desportivo",
+      "assunto": "Apostas Esportivas (Bets)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Doutrina da Proteção Integral (ECA)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Adoção, Guarda e Tutela Infantojuvenil",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Ato Infracional e Medidas Socioeducativas",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Criança e do Adolescente",
+      "assunto": "Conselhos Tutelares e Rede de Proteção",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Idoso e das Pessoas com Deficiência",
+      "assunto": "Estatuto da Pessoa Idosa",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Idoso e das Pessoas com Deficiência",
+      "assunto": "Estatuto da Pessoa com Deficiência (Lei Brasileira de Inclusão)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Idoso e das Pessoas com Deficiência",
+      "assunto": "Acessibilidade e Curatela",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito Racial e Quilombola",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito Indígena",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito de Gênero e Sexualidade (LGBTQIA+)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Antidiscriminatório e das Minorias",
+      "assunto": "Direito das Mulheres",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito dos Animais",
+      "assunto": "Proteção Jurídica da Fauna",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito dos Animais",
+      "assunto": "Direito Animalista e Senciência",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Direito Audiovisual e Fonográfico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Direito da Moda (Fashion Law)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Direito de Imprensa e Liberdade de Expressão",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito do Entretenimento, Cultura e Mídia",
+      "assunto": "Leis de Incentivo à Cultura",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Educacional",
+      "assunto": "Regulação do Ensino Básico e Superior",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Educacional",
+      "assunto": "Contratos Educacionais",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Educacional",
+      "assunto": "Financiamento Estudantil e Inclusão Escolar",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito do Petróleo, Gás e Biocombustíveis",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito da Energia Elétrica",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito Minerário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito Ferroviário e Rodoviário",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito da Energia e Infraestrutura",
+      "assunto": "Direito de Saneamento Básico",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Cooperativo e Terceiro Setor",
+      "assunto": "Atos Cooperativos e Sociedades Cooperativas",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Cooperativo e Terceiro Setor",
+      "assunto": "Associações, Fundações e Organizações Sociais (OS/OSCIP)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Arbitragem (Doméstica e Internacional)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Mediação (Judicial e Extrajudicial)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Conciliação",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Negociação Jurídica",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Dispute Boards (Comitês de Prevenção e Solução de Disputas)",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Justiça Restaurativa",
+      "repositorio": "Direitos-Especiais---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Métodos Adequados de Solução de Conflitos (MASC / ADR)",
+      "assunto": "Online Dispute Resolution (ODR)",
+      "repositorio": "Direitos-Especiais---BR"
+    }
+  ],
+  "originais": [
+    {
+      "titulo": "Lei 8.078/1990 · Código de Defesa do Consumidor",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html",
+      "sha256": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d",
+      "original_no_zip": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d.html",
+      "coleta": "2026-12-02T19:57:52.436481+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Estatuto da Criança e do Adolescente",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html",
+      "sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
+      "original_no_zip": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6.html",
+      "coleta": "2026-12-03T12:20:29.721491+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Planos de Benefícios da Previdência Social",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8213-24-julho-1991-363650-normaatualizada-pl.html",
+      "sha256": "c9279283248694d6c7cbe3659e3d540a18b9e5f78473c4457c01dcd173b71ae3",
+      "original_no_zip": "c9279283248694d6c7cbe3659e3d540a18b9e5f78473c4457c01dcd173b71ae3.html",
+      "coleta": "2026-12-03T12:20:30.318100+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Política Nacional do Meio Ambiente",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6938-31-agosto-1981-366135-normaatualizada-pl.html",
+      "sha256": "911009038dc0f16e5ca057c7372ed6189fa76a4f1e46616caadcbd726c5a0ab2",
+      "original_no_zip": "911009038dc0f16e5ca057c7372ed6189fa76a4f1e46616caadcbd726c5a0ab2.html",
+      "coleta": "2026-12-03T12:20:30.180992+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    }
+  ],
+  "orgaos": [
+    "https://github.com/henrippeters/CVM-BR",
+    "https://github.com/henrippeters/BC-BR",
+    "https://github.com/henrippeters/RFB"
+  ],
+  "criterio_de_lacuna": "Cada assunto aguarda inventário e reconciliação do inteiro teor por órgão, território, série e período. Um diploma de partida pode atender a múltiplos assuntos."
+}
