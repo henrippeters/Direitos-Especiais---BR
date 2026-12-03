@@ -1,0 +1,30 @@
+{
+  "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html": {
+    "titulo": "Lei 8.078/1990 · Código de Defesa do Consumidor",
+    "sha256": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html": {
+    "titulo": "Estatuto da Criança e do Adolescente",
+    "sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8213-24-julho-1991-363650-normaatualizada-pl.html": {
+    "titulo": "Planos de Benefícios da Previdência Social",
+    "sha256": "c9279283248694d6c7cbe3659e3d540a18b9e5f78473c4457c01dcd173b71ae3",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6938-31-agosto-1981-366135-normaatualizada-pl.html": {
+    "titulo": "Política Nacional do Meio Ambiente",
+    "sha256": "911009038dc0f16e5ca057c7372ed6189fa76a4f1e46616caadcbd726c5a0ab2",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  }
+}
