@@ -1,6 +1,23 @@
 {
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "fontes_previstas": 4,
-  "conferidas": 4,
-  "pendencias": []
+  "conferidas": 0,
+  "pendencias": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8213-24-julho-1991-363650-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6938-31-agosto-1981-366135-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    }
+  ]
 }
