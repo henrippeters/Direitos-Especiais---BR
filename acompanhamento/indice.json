@@ -1,10 +1,11 @@
 {
   "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html": {
     "titulo": "Lei 8.078/1990 · Código de Defesa do Consumidor",
-    "sha256": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d",
-    "arquivo": "consultar o manifesto do pacote inicial",
-    "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "sha256": "830f98ee9903742bc1b4d0b6c0f989d05f59e6dd2365a2824dff7023726b9201",
+    "sha256_anterior": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d",
+    "arquivo": "acompanhamento/originais/830f98ee9903742bc1b4d0b6c0f989d05f59e6dd2365a2824dff7023726b9201.html",
+    "data_observacao": "2026-12-19",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html": {
     "titulo": "Estatuto da Criança e do Adolescente",
