@@ -9,10 +9,11 @@
   },
   "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html": {
     "titulo": "Estatuto da Criança e do Adolescente",
-    "sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
-    "arquivo": "consultar o manifesto do pacote inicial",
-    "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "sha256": "aeb2dbee141a1922b72b3a122bbcc4414d49f011af72b3749d81248094bb1abe",
+    "sha256_anterior": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
+    "arquivo": "acompanhamento/originais/aeb2dbee141a1922b72b3a122bbcc4414d49f011af72b3749d81248094bb1abe.html",
+    "data_observacao": "2026-12-24",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8213-24-julho-1991-363650-normaatualizada-pl.html": {
     "titulo": "Planos de Benefícios da Previdência Social",
